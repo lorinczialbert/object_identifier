@@ -1,0 +1,23 @@
+name: object_detector
+description: Real-time object detection using device camera and ML Kit.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Camera live preview + image stream
+  camera: ^0.10.5+9
+
+  # Google ML Kit object detection (uses bundled base model)
+  google_mlkit_object_detection: ^0.13.0
+
+  # Permission handling
+  permission_handler: ^11.3.1
+
+flutter:
+  uses-material-design: true
